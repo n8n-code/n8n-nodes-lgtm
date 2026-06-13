@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-lgtm",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "REST API for LGTM provides data for custom workflow integration. Resources:",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-lgtm",
